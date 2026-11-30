@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://z3n1337.dev">
-    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=W+rizz%2C+L+sleep+schedule;probably+crying+rn;no+skill+issue+here;went+to+bed+yesterday+%28this+week%29;wake+me...+when+you+need+me;gamer+with+cat+ears%2C+what+of+it;high+on+mana%2C+low+on+cope;dopamine+deficiency">
+    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=why+do+you+hate+the+future%3F;respawn+in+3...+2...+1...;lie+or+die;you+died;built+like+a+catboy%2C+plays+like+a+gremlin;they+were+roommates;this+is+fine;buffering...">
   </a>
 </p>
 
