@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://z3n1337.dev">
-    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=Try+again;it%27s+dangerous+to+go+alone;running+on+monsters+and+delusion;alt%2Bf4+yourself;ragequit+prevention%3A+successful;paws+up;catboy+rights;built+different+%28not+really%29">
+    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=hoodie+%2B+cat+ears+is+a+personality;it%27s+dangerous+to+go+alone;he%27s+actually+sleep-deprived+btw;404%3A+sleep+not+found;caffeine+speedrun+any%25;out+of+stamina+irl;now+with+20%25+more+nya;tactical+reload">
   </a>
 </p>
 
