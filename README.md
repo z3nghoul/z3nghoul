@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://z3n1337.dev">
-    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=the+cake+is+a+lie;i+eat+lag+for+breakfast;ragequit+prevention%3A+successful;i+carry+the+whole+team;out+of+stamina+irl;loading...+please+wait;now+with+20%25+more+nya;softlocked+in+real+life">
+    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=404%3A+sleep+not+found;monster+energy+is+a+personality;tactical+reload;why+do+you+hate+the+future%3F;the+cake+is+a+lie;git+gud;war...+war+never+changes;ragequit+prevention%3A+successful">
   </a>
 </p>
 
