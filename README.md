@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://z3n1337.dev">
-    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=this+is+fine;i+use+arch+btw;a+man+chooses%2C+a+slave+obeys;catboys+are+valid+actually;sleep+schedule%3A+nonexistent;currently+in+my+villain+arc;main+character+syndrome+%28self-diagnosed%29;you+died">
+    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=6am+is+just+early+morning+right;such+good+vibes;why+do+you+hate+the+future%3F;catboys+are+valid+actually;running+on+fumes+and+spite;not+a+phase+%28it%27s+a+lifestyle+choice%29;tail+goes+swish;currently+in+my+villain+arc">
   </a>
 </p>
 
