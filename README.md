@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://z3n1337.dev">
-    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=currently+winning+ranked;new+phone+who+dis;catboy+%2F+vibes;in+my+flop+era;caffeine+speedrun+any%25;git+gud;perfectly+balanced+as+all+things+should+be;saving+private+me">
+    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=loading...+please+wait;living+rent+free+in+my+head;i+carry+the+whole+team;uninstalling+feelings;a+python-free+environment%21;catboys+are+valid+actually;i+ran+out+of+slots;i+eat+lag+for+breakfast">
   </a>
 </p>
 
