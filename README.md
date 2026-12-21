@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://z3n1337.dev">
-    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=running+on+fumes+and+spite;alt%2Bf4+yourself;now+with+20%25+more+nya;respawn+in+3...+2...+1...;crying+in+144hz;catboy+%2F+femboy;this+is+fine;lie+or+die">
+    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=living+rent+free+in+my+head;running+on+fumes+and+spite;the+cake+is+a+lie;niko%2C+let%27s+go+bowling;a+man+chooses%2C+a+slave+obeys;keep+your+friends+close;femboy+adjacent;caffeine+speedrun+any%25">
   </a>
 </p>
 
