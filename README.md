@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://z3n1337.dev">
-    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=i+carry+the+whole+team;touch+grass%3F+in+this+economy%3F;the+cake+is+a+lie;my+kda+is+a+work+of+art;went+for+water+and+never+came+back;war...+war+never+changes;nyaing+internally;ragequit+prevention%3A+successful">
+    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=respawn+in+3...+2...+1...;nyaing+internally;my+kda+is+a+work+of+art;i%27ll+fix+it+tomorrow+%28i+won%27t%29;catboy+rights;i+use+arch+btw;pressing+W+in+real+life;niko%2C+let%27s+go+bowling">
   </a>
 </p>
 
