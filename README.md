@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://z3n1337.dev">
-    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=running+on+fumes+and+spite;the+floor+is+lava+%28literally%29;catboys+are+valid+actually;keep+your+friends+close;he%27s+actually+sleep-deprived+btw;the+cake+is+a+lie;catboy+%2F+vibes;niko%2C+let%27s+go+bowling">
+    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=touch+grass%3F+in+this+economy%3F;not+a+bug%2C+a+feature;i+eat+lag+for+breakfast;i+have+a+type%3A+fictional;gamer+fuel%3A+monsters+and+anxiety;it%27s+not+a+phase+mom+it%27s+a+lifestyle;why+do+you+hate+the+future%3F;tactical+reload">
   </a>
 </p>
 
