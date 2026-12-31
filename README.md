@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://z3n1337.dev">
-    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=keep+your+friends+close;skill+ceiling%3A+the+sky;all+your+base+are+belong+to+us;high+on+mana%2C+low+on+cope;he%27s+actually+sleep-deprived+btw;sleep+is+a+myth;i%27ll+fix+it+tomorrow+%28i+won%27t%29;a+man+chooses%2C+a+slave+obeys">
+    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=a+python-free+environment%21;living+rent+free+in+my+head;currently+in+my+villain+arc;running+on+fumes+and+spite;they+were+roommates;war...+war+never+changes;i+eat+lag+for+breakfast;i+am+speed+%28i+am+not%29">
   </a>
 </p>
 
