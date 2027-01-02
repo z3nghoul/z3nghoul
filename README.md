@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://z3n1337.dev">
-    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=the+cake+is+a+lie;it%27s+not+a+phase+mom+it%27s+a+lifestyle;i+used+to+be+an+adventurer+like+you;in+my+flop+era;sleep+schedule%3A+nonexistent;zero+fall+damage%2C+all+skill;press+F+to+pay+respects;my+timezone+is+4am">
+    <img alt="splash" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=22&duration=2600&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&height=40&lines=stay+a+while+and+listen;the+floor+is+lava+%28literally%29;respawn+in+3...+2...+1...;the+cake+is+a+lie;crying+in+144hz;sleep+deprivation;niko%2C+let%27s+go+bowling;not+a+phase+%28it%27s+a+lifestyle+choice%29">
   </a>
 </p>
 
